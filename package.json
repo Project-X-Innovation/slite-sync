@@ -1,0 +1,50 @@
+{
+  "name": "slite-sync",
+  "version": "0.1.0",
+  "description": "CLI tool for AI coding agents to interact with Slite documentation",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "slite-sync": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:e2e": "tsx src/e2e/integration.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "slite",
+    "cli",
+    "documentation",
+    "ai"
+  ],
+  "author": "Project X Innovation",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Project-X-Innovation/slite-sync.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Project-X-Innovation/slite-sync/issues"
+  },
+  "homepage": "https://github.com/Project-X-Innovation/slite-sync#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
